@@ -3,17 +3,16 @@
   "files": [
     {
       "name": "3013700.zip",
-      "sha256": "c7f7ce42c0c23abda310b279b86ea1592b23a6ba05a2f9c9d8297b4ef4bf7e81",
-      "size": 273137
+      "size": 130854,
+      "sha256": "47e5b26ac2d3be132169323e389cc19ddd49c7d3641ee705de32e9f39a7dca93"
     }
   ],
   "merge": false,
   "original": {
     "name": "3013700.zip",
-    "sha256": "c7f7ce42c0c23abda310b279b86ea1592b23a6ba05a2f9c9d8297b4ef4bf7e81",
-    "size": 273137
+    "size": 130854
   },
-  "repository": "downloads-09",
+  "repository": "downloads-10",
   "schema": 1,
-  "last_update_date": "2026-10-21T04:44:46Z"
+  "last_update_date": "2026-12-08T07:17:19Z"
 }
